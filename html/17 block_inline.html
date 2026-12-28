@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+      /* span, a, strong, em {
+    border: 1px solid black;
+    padding: 5px;
+   margin-right: 5px;
+      } */
+
+       .container {
+            border: 1px solid lightgray;
+            padding: 10px;
+        }
+
+        /* div, p {
+            border: 1px solid gray;
+            padding: 10px;
+            margin-bottom: 10px;
+        }
+
+        span, a {
+            background-color: lightgray;
+            color: indianred;
+            padding: 5px;
+            margin-right: 5px;
+        } */
+   .outer-block{
+    border :1px solid black;
+    padding: 10px;
+    margin-bottom: 10px;
+
+   }
+   .inner-block{
+    background-color: rgb(60, 158, 190);
+    padding: 10 px;
+    margin-top:5px ;
+    border: 1px solid black;
+   }
+   
+   span, em {
+      background-color:lightgray;
+      color: red;
+      padding: 3px;
+     margin-right: 3px
+   }
+
+   #style3 {
+    background-color: aqua;
+    border-radius:12px ;
+    color:white;
+   }
+   #different{
+    color: white;
+    background-color: orange;
+   }
+    </style>
+</head>
+<body>
+    <div>
+        <h1> this is a headig</h1>
+<p>this is  a paragraph</p>
+<ul>
+    <li> ijfd 1</li>
+    <li>fdf 2</li>
+    <li> ffffff 3</li>
+</ul>
+    </div>
+
+
+    <div> 
+<p>This is another block-level element. It can contain other block and inline elements.</p>
+      <p>This is a nested block-level element.</p>    </div>
+
+       <p>
+       This is a paragraph of text with <span style="background-color:yellow;">inline</span> elements.
+       You can use inline elements to add emphasis, links, and other small modifications to text.
+    </p>
+      <p>
+          Here is a <a href="#">link</a> embedded within a paragraph using the inline element.
+     </p>
+      <p>
+          <strong>Bold</strong> and <em>italic</em> text are examples of inline elements.
+     </p>
+<div>
+     <h1>Article title</h1>
+     <p> written by <strong>Author Name</strong> on <em> June 12, 2024.</em></p>
+     <p>This is the first paragraph of the article .It contains some <a href=" ">important links </a>and <span style="color:red"> highlighted text</span> </a> </p>
+    <p>This is the second paragraph it also icludes a image </p>
+   <img src="../scene.jpeg ">
+</div>
+    
+SCENARIO O1
+<div class="outer-block">
+ <h2>This is an outer div element (block)</h2>
+ <div class="inner-block">
+ <p>This is an inner div element (block) nested within the outer div.</p>    
+ </div>
+</div>
+ 
+<hr>
+            SCENARIO 2
+<p> This is a paragraph containing <span > inline </span> elements <span> within</span> the text</p>
+<p>Another <em> example</em> with emphasized text</p>
+                  SCENARIO3
+                  <hr>
+ <p> This is a <span id="style3" > styled</span> text with <span id="different"> different</span> inline elements.</p>
+ <P>Another example with <span id="style3"> custom </span> styles .</P>                 
+
+                        SCENARIO4
+<div class="contains">
+ <div> This is a div element (block)</div>   
+
+ <P> this is a paragraph element</P>
+ <span> This is a span element(inline)</span>
+ <a href="#">  This is an anchor element (inline)</a>
+  </div>                     
+
+</body>
+</html>
